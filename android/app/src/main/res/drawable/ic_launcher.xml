@@ -1,0 +1,17 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Kotha BD launcher icon: teal rounded square, white chat bubble,
+         red dot (Bangladesh flag colours). -->
+    <path
+        android:fillColor="#006A4E"
+        android:pathData="M0,24 Q0,0 24,0 L84,0 Q108,0 108,24 L108,84 Q108,108 84,108 L24,108 Q0,108 0,84 Z"/>
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M28,30 L80,30 Q88,30 88,38 L88,64 Q88,72 80,72 L52,72 L36,86 L36,72 L28,72 Q20,72 20,64 L20,38 Q20,30 28,30 Z"/>
+    <path
+        android:fillColor="#F42A41"
+        android:pathData="M54,40 m-9,0 a9,9 0 1,0 18,0 a9,9 0 1,0 -18,0"/>
+</vector>
